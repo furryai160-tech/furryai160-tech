@@ -87,28 +87,6 @@ Operations     ▸ Server Stability, Docker, CI/CD (GitHub Actions), Linux Produ
 
 ---
 
-### 📊 GitHub Metrics
-
 <div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=furryai160-tech&theme=github_dark&show_icons=true&hide_border=true&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=furryai160-tech&theme=default&show_icons=true&hide_border=true&count_private=true" />
-    <img src="https://github-readme-stats.shion.dev/api?username=furryai160-tech&theme=default&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=furryai160-tech&theme=github_dark&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=furryai160-tech&theme=clean&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=furryai160-tech&theme=clean&hide_border=true" alt="Streak Stats" height="165" />
-  </picture>
-
-  <br/><br/>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=furryai160-tech&theme=github_dark&hide_border=true&layout=compact" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=furryai160-tech&theme=default&hide_border=true&layout=compact" />
-    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=furryai160-tech&theme=default&hide_border=true&layout=compact" alt="Top Languages" />
-  </picture>
-
+  <sub><b>Yasseen Sabry Elawamy</b> • Backend Architect (Go • Rust • Node.js)</sub>
 </div>
