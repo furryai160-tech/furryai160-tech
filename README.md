@@ -1,5 +1,10 @@
 <div align="center">
 
+  <!-- 🌟 Profile Banner -->
+  <img src="./assets/banner.jpg" alt="Yasseen Sabry Elawamy — Backend Architect" width="100%" />
+
+  <br/><br/>
+
   <!-- ⚡ Clean Dual-Theme Engineering Header -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%7C+Rust+%7C+Node.js;Building+Scalable+Systems+%26+Production+Platforms" />
