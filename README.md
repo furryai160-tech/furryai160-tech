@@ -1,17 +1,17 @@
 <div align="center">
 
-  <!-- ⚡ Dynamic Light/Dark Typing Header -->
+  <!-- ⚡ Clean Dual-Theme Engineering Header -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E6EDF3&center=true&vCenter=true&width=620&lines=Yaseen+Alawamy;Back-End+Engineer+%7C+Go+%26+Rust;Building+High-Performance+%26+Scalable+Systems" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F2328&center=true&vCenter=true&width=620&lines=Yaseen+Alawamy;Back-End+Engineer+%7C+Go+%26+Rust;Building+High-Performance+%26+Scalable+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F2328&center=true&vCenter=true&width=620&lines=Yaseen+Alawamy;Back-End+Engineer+%7C+Go+%26+Rust;Building+High-Performance+%26+Scalable+Systems" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" alt="Yaseen Alawamy" />
   </picture>
 
   <p>
-    <b>Back-End Engineer</b> • Go (Golang) & Rust • APIs, Distributed Systems & Concurrency
+    <b>Designing low-latency services, resilient APIs, and concurrent systems in Go & Rust</b>
   </p>
 
-  <!-- 🌐 Professional Links (Replace with your actual links) -->
+  <!-- 🌐 Contact & Professional Links (Update LinkedIn & Portfolio URLs) -->
   <p>
     <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -22,46 +22,58 @@
 
 ---
 
-### 👨‍💻 About Me
+### ⚡ Engineering Focus
 
-Back-End Engineer focused on **Go** and **Rust**, designing reliable APIs, concurrent services, and low-latency systems.
+```text
+Architecture   ▸ Clean / Hexagonal Architecture, Microservices, Event-Driven Systems
+Performance    ▸ Go Goroutines & Channels, Rust Async (Tokio), Connection Pooling, Caching
+Reliability    ▸ Structured Logging, Graceful Shutdown, Rate Limiting, Unit & Integration Tests
+Deployment     ▸ Docker, Multi-stage Builds, CI/CD (GitHub Actions), Linux Environments
+```
 
-- 🔭 **Currently building:** Scalable backend services & CLI/system tools in Go and Rust
-- 🌱 **Exploring:** Distributed systems, gRPC, message queues, and observability
-- 💬 **Ask me about:** Go concurrency, Rust ownership/async, REST/gRPC APIs, PostgreSQL, Docker
-- 🤝 **Open to:** Back-End Engineering roles, open-source contributions, and system design discussions
+- 🔭 **Building:** Production-grade backend services, REST/gRPC APIs, and high-concurrency workers in **Go** & **Rust**
+- 🌱 **Deepening:** Distributed consensus, message brokers (Kafka / NATS), and observability (Prometheus / OpenTelemetry)
+- 🤝 **Open to:** Back-End Engineering roles, remote opportunities, and challenging systems work
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Systems & Projects
 
-| Project | Description | Core Stack | Link |
+> Replace these placeholders with your real repositories as you push them — companies look at **architecture, tests, and Docker setup** first.
+
+| Project | What It Does | Engineering Highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| **Project One** | Short 1-line description of what it solves & key metric | `Go` • `PostgreSQL` • `Docker` | [Repo](https://github.com/furryai160-tech/project-1) |
-| **Project Two** | Short 1-line description (e.g. high-throughput API / CLI) | `Rust` • `Tokio` • `Redis` | [Repo](https://github.com/furryai160-tech/project-2) |
-| **Project Three** | Short 1-line description (e.g. microservice / queue worker) | `Go` • `gRPC` • `Kafka` | [Repo](https://github.com/furryai160-tech/project-3) |
+| **[Project 1](https://github.com/furryai160-tech/project-1)** | High-concurrency REST/gRPC service | Rate limiting, JWT auth, graceful shutdown, Docker | `Go` • `PostgreSQL` • `Redis` |
+| **[Project 2](https://github.com/furryai160-tech/project-2)** | Async worker / proxy / CLI tool | Zero-copy parsing, Tokio async runtime, benchmarks | `Rust` • `Tokio` • `SQLite` |
+| **[Project 3](https://github.com/furryai160-tech/project-3)** | Event-driven microservice | Outbox pattern, message queue, CI/CD pipeline | `Go` • `Kafka` • `Docker` |
 
 ---
 
-### 🛠️ Core Tech Stack
+### 🛠️ Tech Stack
 
-**Languages**
+**Core Languages**
 <br/>
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Back-End, Databases & Infrastructure**
+**APIs, Data & Messaging**
 <br/>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Infrastructure & Tooling**
+<br/>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Metrics
 
 <div align="center">
 
