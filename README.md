@@ -2,13 +2,13 @@
 
   <!-- ⚡ Clean Dual-Theme Engineering Header -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=680&lines=Yaseen+Alawamy;Back-End+Engineer+%E2%80%A2+Go+%26+Rust;High-Throughput+APIs+%26+Distributed+Systems" alt="Yaseen Alawamy" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" alt="Yasseen Sabry Elawamy" />
   </picture>
 
   <p>
-    <b>Designing low-latency services, resilient APIs, and concurrent systems in Go & Rust</b>
+    📍 <b>Egypt</b> • Backend Architect at <b>Devzix</b> • Go & Rust Systems Engineer
   </p>
 
   <!-- 🌐 Contact & Professional Links (Update LinkedIn & Portfolio URLs) -->
@@ -22,30 +22,37 @@
 
 ---
 
-### ⚡ Engineering Focus
+### 👨‍💻 About Me
 
-```text
-Architecture   ▸ Clean / Hexagonal Architecture, Microservices, Event-Driven Systems
-Performance    ▸ Go Goroutines & Channels, Rust Async (Tokio), Connection Pooling, Caching
-Reliability    ▸ Structured Logging, Graceful Shutdown, Rate Limiting, Unit & Integration Tests
-Deployment     ▸ Docker, Multi-stage Builds, CI/CD (GitHub Actions), Linux Environments
-```
+I'm **Yasseen Sabry Elawamy**, a Backend Architect and Software Engineer from Egypt (born 2008) specializing in **Go** and **Rust**. I design and operate production backend infrastructure for **EdTech**, **E-Commerce**, and **Healthcare** platforms, combining high-throughput APIs with reliable database architecture.
 
-- 🔭 **Building:** Production-grade backend services, REST/gRPC APIs, and high-concurrency workers in **Go** & **Rust**
-- 🌱 **Deepening:** Distributed consensus, message brokers (Kafka / NATS), and observability (Prometheus / OpenTelemetry)
-- 🤝 **Open to:** Back-End Engineering roles, remote opportunities, and challenging systems work
+- 🏗️ **Current Role:** Backend Architect at **Devzix** — leading server architecture, database design, and high-speed data processing
+- ⚡ **Core Focus:** Concurrent backend services, scalable APIs, and resilient production infrastructure
+- 🤝 **Open to:** Backend Engineering roles (Go / Rust), technical consulting, and scalable system builds
 
 ---
 
-### 🚀 Featured Systems & Projects
+### ⚡ Engineering Focus
 
-> Replace these placeholders with your real repositories as you push them — companies look at **architecture, tests, and Docker setup** first.
+```text
+Architecture   ▸ Backend System Design, Clean Architecture, Database Modeling, REST & gRPC APIs
+Performance    ▸ Go Concurrency (Goroutines/Channels), Rust Async (Tokio), Caching & Query Tuning
+Domains        ▸ High-Concurrency EdTech, E-Commerce Order Pipelines, Healthcare & Clinic Systems
+Operations     ▸ Server Stability, Docker, CI/CD (GitHub Actions), Linux Production Environments
+```
 
-| Project | What It Does | Engineering Highlights | Stack |
+---
+
+### 🚀 Production Platforms & Selected Work
+
+| Platform | Domain | Role & Engineering Impact | Link |
 | :--- | :--- | :--- | :--- |
-| **[Project 1](https://github.com/furryai160-tech/project-1)** | High-concurrency REST/gRPC service | Rate limiting, JWT auth, graceful shutdown, Docker | `Go` • `PostgreSQL` • `Redis` |
-| **[Project 2](https://github.com/furryai160-tech/project-2)** | Async worker / proxy / CLI tool | Zero-copy parsing, Tokio async runtime, benchmarks | `Rust` • `Tokio` • `SQLite` |
-| **[Project 3](https://github.com/furryai160-tech/project-3)** | Event-driven microservice | Outbox pattern, message queue, CI/CD pipeline | `Go` • `Kafka` • `Docker` |
+| **Devzix** | Software Agency | **Backend Architect** — System architecture, server reliability, API & database integration | — |
+| **Alshater Academy** | EdTech | Backend infrastructure for concurrent students, subscriptions, lessons & online exams | [Live](https://aya.alshateracademy.com) |
+| **Morbido** | E-Commerce | Designed & built web + mobile platform: product catalog, size variants & order system | [Live](https://morbido-bed.com/) |
+| **Teryaq Go & Medical System** | HealthTech | Clinic, patient & appointment management system + pharmacy/medical service app | `Private` |
+| **Souq El-Gomaa & Sadaqet El-Gomaa** | Marketplace / Social | E-commerce trading platform & community charity/donation initiative | `Private` |
+| **Binox** | Digital Platform | Backend & platform engineering within production portfolio | `Private` |
 
 ---
 
