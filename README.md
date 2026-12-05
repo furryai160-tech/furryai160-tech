@@ -2,13 +2,13 @@
 
   <!-- ⚡ Clean Dual-Theme Engineering Header -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%26+Rust;Building+Scalable+Systems+%26+Production+Platforms" alt="Yasseen Sabry Elawamy" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=E6EDF3&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%7C+Rust+%7C+Node.js;Building+Scalable+Systems+%26+Production+Platforms" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%7C+Rust+%7C+Node.js;Building+Scalable+Systems+%26+Production+Platforms" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=1F2328&center=true&vCenter=true&width=700&lines=Yasseen+Sabry+Elawamy;Backend+Architect+%E2%80%A2+Go+%7C+Rust+%7C+Node.js;Building+Scalable+Systems+%26+Production+Platforms" alt="Yasseen Sabry Elawamy" />
   </picture>
 
   <p>
-    📍 <b>Egypt</b> • Backend Architect at <b>Devzix</b> • Go & Rust Systems Engineer
+    📍 <b>Egypt</b> • Backend Architect at <b>Devzix</b> • Go, Rust & Node.js Engineer
   </p>
 
   <!-- 🌐 Contact & Professional Links (Update LinkedIn & Portfolio URLs) -->
@@ -24,11 +24,11 @@
 
 ### 👨‍💻 About Me
 
-I'm **Yasseen Sabry Elawamy**, a Backend Architect and Software Engineer from Egypt (born 2008) specializing in **Go** and **Rust**. I design and operate production backend infrastructure for **EdTech**, **E-Commerce**, and **Healthcare** platforms, combining high-throughput APIs with reliable database architecture.
+I'm **Yasseen Sabry Elawamy**, a Backend Architect and Software Engineer from Egypt (born 2008) specializing in **Go**, **Rust**, and **Node.js**. I design and operate production backend infrastructure for **EdTech**, **E-Commerce**, and **Healthcare** platforms, combining high-throughput APIs with reliable database architecture.
 
 - 🏗️ **Current Role:** Backend Architect at **Devzix** — leading server architecture, database design, and high-speed data processing
 - ⚡ **Core Focus:** Concurrent backend services, scalable APIs, and resilient production infrastructure
-- 🤝 **Open to:** Backend Engineering roles (Go / Rust), technical consulting, and scalable system builds
+- 🤝 **Open to:** Backend Engineering roles (Go / Rust / Node.js), technical consulting, and scalable system builds
 
 ---
 
@@ -58,10 +58,12 @@ Operations     ▸ Server Stability, Docker, CI/CD (GitHub Actions), Linux Produ
 
 ### 🛠️ Tech Stack
 
-**Core Languages**
+**Core Languages & Runtimes**
 <br/>
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **APIs, Data & Messaging**
